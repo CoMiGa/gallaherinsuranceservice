@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gallaher Insurance Service | Independent Insurance Agent Serving All of Kansas</title>
+<meta name="description" content="Lindy Gallaher, independent health and life insurance agent serving all of Kansas since 1977. Call (785) 539-5676 for a free quote.">
+<style>
+  :root {
+    --navy: #1f3a5f;
+    --navy-dark: #152a46;
+    --wheat: #c9a227;
+    --ink: #1d2430;
+    --muted: #5a6474;
+    --bg: #f6f4ef;
+    --card: #ffffff;
+    --line: #e3dfd5;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: var(--ink);
+    background: var(--bg);
+    line-height: 1.6;
+    font-size: 17px;
+  }
+  a { color: var(--navy); }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
+
+  /* Header */
+  header {
+    position: sticky; top: 0; z-index: 10;
+    background: var(--navy);
+    color: #fff;
+    box-shadow: 0 1px 0 rgba(0,0,0,.15);
+  }
+  .bar { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 12px 20px; max-width: 1040px; margin: 0 auto; }
+  .brand { font-weight: 700; font-size: 18px; letter-spacing: .2px; color: #fff; text-decoration: none; }
+  nav { display: flex; align-items: center; gap: 20px; }
+  nav a { color: #dfe7f1; text-decoration: none; font-size: 15px; }
+  nav a:hover { color: #fff; }
+  .call {
+    background: var(--wheat); color: var(--navy-dark) !important;
+    font-weight: 700; padding: 8px 14px; border-radius: 6px; white-space: nowrap;
+  }
+  @media (max-width: 720px) { nav a:not(.call) { display: none; } }
+
+  /* Hero */
+  .hero { background: linear-gradient(180deg, var(--navy) 0%, var(--navy-dark) 100%); color: #fff; padding: 72px 0 80px; }
+  .hero h1 { font-size: clamp(32px, 5vw, 48px); line-height: 1.15; margin: 0 0 12px; }
+  .hero p { font-size: 20px; color: #d6dfea; margin: 0 0 28px; max-width: 620px; }
+  .btn {
+    display: inline-block; text-decoration: none; font-weight: 700;
+    padding: 14px 22px; border-radius: 8px; font-size: 17px;
+  }
+  .btn-primary { background: var(--wheat); color: var(--navy-dark); }
+  .btn-ghost { border: 2px solid rgba(255,255,255,.6); color: #fff; margin-left: 10px; }
+  .btn-outline { border: 2px solid var(--navy); color: var(--navy); }
+  .btn:hover { filter: brightness(1.05); }
+
+  /* Sections */
+  section { padding: 64px 0; }
+  h2 { font-size: 30px; margin: 0 0 8px; color: var(--navy-dark); }
+  .lead { color: var(--muted); margin: 0 0 32px; max-width: 680px; }
+
+  .about { display: grid; grid-template-columns: 1fr 1.4fr; gap: 40px; align-items: start; }
+  .about .facts { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 24px; }
+  .facts dt { font-size: 13px; text-transform: uppercase; letter-spacing: .8px; color: var(--muted); }
+  .facts dd { margin: 2px 0 16px; font-weight: 600; }
+  .facts dd:last-child { margin-bottom: 0; }
+  @media (max-width: 760px) { .about { grid-template-columns: 1fr; } }
+
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 26px; }
+  .card h3 { margin: 0 0 12px; font-size: 21px; color: var(--navy-dark); }
+  .card ul { margin: 0; padding-left: 20px; }
+  .card li { margin: 4px 0; }
+  .card p { margin: 0 0 18px; color: var(--muted); }
+
+  .alt { background: #fff; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+
+  /* Contact */
+  .contact { text-align: center; }
+  .contact .phone { font-size: clamp(30px, 5vw, 42px); font-weight: 800; color: var(--navy); text-decoration: none; display: inline-block; margin: 8px 0 6px; }
+  .contact .hours { color: var(--muted); margin: 0 0 24px; }
+  .contact .email { margin: 0 0 4px; font-size: 19px; font-weight: 600; }
+  @media (max-width: 480px) { .contact .btn-outline { margin: 12px 0 0 !important; } }
+
+  footer { background: var(--navy-dark); color: #b8c4d4; font-size: 14px; padding: 24px 0; text-align: center; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="bar">
+    <a class="brand" href="#top">Gallaher Insurance Service</a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#coverage">Coverage</a>
+      <a href="#quotes">Dental &amp; Short Term</a>
+      <a href="#contact">Contact</a>
+      <a class="call" href="tel:+17855395676">(785) 539-5676</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap">
+      <h1>Gallaher Insurance Service</h1>
+      <p>Independent health and life insurance agent serving all of Kansas since 1977.</p>
+      <a class="btn btn-primary" href="tel:+17855395676">Call for a Free Quote</a>
+      <a class="btn btn-ghost" href="#coverage">See Coverage</a>
+    </div>
+  </div>
+
+  <section id="about">
+    <div class="wrap about">
+      <div class="facts">
+        <dl>
+          <dt>Agent</dt><dd>Lindy Gallaher</dd>
+          <dt>Independent agent since</dt><dd>1977</dd>
+          <dt>Serving</dt><dd>All of Kansas</dd>
+          <dt>Hours</dt><dd>Monday to Friday, 9am to 5pm</dd>
+          <dt>Email</dt><dd><a href="mailto:lindygallaher@gmail.com">lindygallaher@gmail.com</a></dd>
+        </dl>
+      </div>
+      <div>
+        <h2>About Lindy</h2>
+        <p>Lindy Gallaher has worked as an independent health and life insurance agent since 1977, helping clients across Kansas find the right coverage.</p>
+        <p>A native of Manhattan, Kansas, Lindy and his wife, Beth, are both Kansas State University graduates.</p>
+        <p>As an independent agent, Lindy represents many top-rated insurance companies, so he can compare options and find a plan that fits your needs and budget.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="coverage" class="alt">
+    <div class="wrap">
+      <h2>Coverage Options</h2>
+      <p class="lead">Plans for all ages. Call to talk through your options at no cost.</p>
+      <div class="grid">
+        <div class="card">
+          <h3>Life Insurance</h3>
+          <ul>
+            <li>Term life</li>
+            <li>Universal life</li>
+            <li>Final expense plans</li>
+            <li>Guaranteed issue life</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Health Insurance</h3>
+          <ul>
+            <li>Major medical</li>
+            <li>Medicare supplements</li>
+            <li>Temporary short-term plans</li>
+            <li>Immigrant insurance plans</li>
+            <li>Dental and vision plans</li>
+            <li>Travel insurance</li>
+            <li>Cancer plans</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="quotes">
+    <div class="wrap">
+      <h2>Get a Quote Online</h2>
+      <p class="lead">For dental and short-term medical coverage, you can compare plans and apply directly online.</p>
+      <div class="grid">
+        <div class="card">
+          <h3>Dental Plans</h3>
+          <p>Learn more about dental plans and apply for coverage on the Spirit Dental website.</p>
+          <a class="btn btn-outline" href="https://www.spiritdental.com/get-a-quote?agent=001C000000pKmLoIAK#/plans" target="_blank" rel="noopener">Find Out More</a>
+        </div>
+        <div class="card">
+          <h3>Short Term Medical</h3>
+          <p>Learn more about coverage options and rates, and apply for coverage directly online with Pivot Health.</p>
+          <a class="btn btn-outline" href="https://www.pivothealth.com/product/short-term-health-insurance/?agent_id=39603&amp;utm_source=39603&amp;utm_medium=24546&amp;utm_campaign=agents" target="_blank" rel="noopener">Find Out More</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="alt contact">
+    <div class="wrap">
+      <h2>Contact Us for a Free Consultation</h2>
+      <a class="phone" href="tel:+17855395676">(785) 539-5676</a>
+      <p class="email"><a href="mailto:lindygallaher@gmail.com">lindygallaher@gmail.com</a></p>
+      <p class="hours">Monday to Friday, 9am to 5pm</p>
+      <a class="btn btn-primary" href="tel:+17855395676">Call Now</a>
+      <a class="btn btn-outline" href="mailto:lindygallaher@gmail.com?subject=Insurance%20quote%20request" style="margin-left:10px">Email Lindy</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">&copy; <span id="yr">2026</span> Gallaher Insurance Service. All rights reserved.</div>
+</footer>
+
+<script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
+</body>
+</html>
